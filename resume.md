@@ -27,16 +27,20 @@ Research Laboratory Experiments | Self-Report Surveys | EEG | Eye-Tracking
 Graduate Student Researcher & Laboratory Manager Spring 2025-Present
 Emotions in Context Lab, Advisor: Dr. Katie Hoemann
 Department of Psychology, University of Kansas
+
 Graduate Student Researcher August 2023-Present
 Affective Communication and Computing Lab, Advisor: Dr. Jeffrey Girard
 Department of Psychology, University of Kansas
+
 Laboratory Manager July 2021-July 2023
 Infant Learning Lab, Advisor: Dr. Jenny R. Saffran
 Department of Psychology, University of Wisconsin-Madison
 Research Assistant September 2019-May 2023
+
 Niedenthal Emotions Lab
 Department of Psychology, University of Wisconsin-Madison
 Advisors: Dr. Paula M. Niedenthal and Dr. Ryan S. Hampton
+
 Research Assistant September 2018-May 2021
 Language and Cognitive Neuroscience Lab, Advisor: Dr. Maryellen MacDonald
 Department of Psychology, University of Wisconsin-Madison
