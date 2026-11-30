@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orpheon - Ad-Free Music Player for Android, TV &amp; Wear OS</title>
+<meta name="description" content="Orpheon is an extension-based music player for Android, Android TV and Wear OS. Play your own files, Live Radio and the extensions you choose. Ad-free, GPL-3.0, formerly Myspoti. Download version 1.0.0 from the releases page.">
+<meta name="keywords" content="orpheon, myspoti, music player, android music player, android tv music player, wear os music player, ad-free, adblock, lyrics, live radio, jetpack compose, kotlin, spotify client, apple music, music video">
+<meta name="author" content="Orpheon">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://github.com/daoy9599/Orpheon/releases">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Orpheon - Ad-Free Music Player for Android, TV &amp; Wear OS">
+<meta property="og:description" content="An extension-based music player for Android, Android TV and Wear OS. Your files, Live Radio, and the extensions you choose. Version 1.0.0 is available now.">
+<meta property="og:url" content="https://github.com/daoy9599/Orpheon/releases">
+<meta property="og:site_name" content="Orpheon">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Orpheon - Ad-Free Music Player for Android, TV &amp; Wear OS">
+<meta name="twitter:description" content="An extension-based music player for Android, Android TV and Wear OS. Your files, Live Radio, and the extensions you choose.">
+<meta name="theme-color" content="#4c3edb">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Orpheon",
+  "alternateName": "Myspoti",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "Android, Android TV, Wear OS",
+  "softwareVersion": "1.0.0",
+  "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+  "description": "An extension-based music player for Android, Android TV and Wear OS. Sound comes from your own files, Live Radio, or the extensions you install. Songs, albums and artists are described by public catalogs such as Deezer, iTunes and MusicBrainz.",
+  "url": "https://github.com/daoy9599/Orpheon/releases",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+<style>
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    padding: 0;
+    background: #f4f5fa;
+    color: #1e2030;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.7;
+  }
+  .wrap {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 28px 20px 64px;
+  }
+  section.card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 28px 30px;
+    margin: 0 0 26px;
+    box-shadow: 0 6px 22px rgba(30, 32, 48, 0.07);
+    border: 1px solid #e7e8f2;
+  }
+  .hero {
+    background: linear-gradient(140deg, #4c3edb 0%, #7a5cf0 45%, #16b8a6 100%);
+    color: #ffffff;
+    border: none;
+    text-align: center;
+    padding: 48px 30px 44px;
+    box-shadow: 0 14px 34px rgba(76, 62, 219, 0.28);
+  }
+  h1 {
+    font-size: 2.3rem;
+    line-height: 1.2;
+    margin: 0 0 14px;
+    letter-spacing: -0.6px;
+    font-weight: 800;
+  }
+  h2 {
+    font-size: 1.42rem;
+    line-height: 1.3;
+    margin: 0 0 14px;
+    color: #241f6b;
+    letter-spacing: -0.3px;
+    font-weight: 750;
+  }
+  h3 {
+    font-size: 1.06rem;
+    margin: 22px 0 6px;
+    color: #2b2d40;
+    font-weight: 700;
+  }
+  p { margin: 0 0 14px; }
+  p:last-child { margin-bottom: 0; }
+  .lead {
+    font-size: 1.1rem;
+    margin: 0 auto 26px;
+    max-width: 640px;
+    color: rgba(255, 255, 255, 0.94);
+  }
+  .btn {
+    display: inline-block;
+    background: linear-gradient(120deg, #ffb347 0%, #ff6f91 55%, #ff4d6d 100%);
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 1.08rem;
+    padding: 17px 38px;
+    border-radius: 999px;
+    box-shadow: 0 10px 24px rgba(255, 79, 109, 0.42);
+    letter-spacing: 0.2px;
+  }
+  .btn:hover { filter: brightness(1.06); }
+  .btn-large {
+    display: block;
+    max-width: 420px;
+    margin: 8px auto 18px;
+    text-align: center;
+    font-size: 1.18rem;
+    padding: 20px 30px;
+  }
+  .version-note {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.18);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 999px;
+    padding: 6px 18px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 24px;
+  }
+  ul, ol { margin: 0 0 14px; padding-left: 22px; }
+  li { margin-bottom: 9px; }
+  ol.steps { padding-left: 24px; }
+  ol.steps li { margin-bottom: 12px; }
+  .note {
+    background: #eef1ff;
+    border-left: 4px solid #4c3edb;
+    border-radius: 8px;
+    padding: 16px 18px;
+    font-size: 0.97rem;
+    margin: 18px 0 0;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 18px;
+    margin-top: 8px;
+  }
+  .feature {
+    background: #fafaff;
+    border: 1px solid #e8e9f5;
+    border-radius: 12px;
+    padding: 18px 18px 16px;
+  }
+  .feature h3 { margin: 0 0 6px; font-size: 1rem; color: #241f6b; }
+  .feature p { font-size: 0.95rem; color: #4a4d63; margin: 0; }
+  .faq-q {
+    font-weight: 700;
+    color: #241f6b;
+    margin: 22px 0 4px;
+    font-size: 1.02rem;
+  }
+  .faq-q:first-of-type { margin-top: 6px; }
+  footer {
+    text-align: center;
+    font-size: 0.88rem;
+    color: #6b6e83;
+    padding: 4px 10px 0;
+  }
+  footer a { color: #4c3edb; text-decoration: none; font-weight: 600; }
+  a { color: #4c3edb; }
+  @media (max-width: 600px) {
+    body { font-size: 16px; }
+    .wrap { padding: 16px 12px 44px; }
+    section.card { padding: 22px 18px; border-radius: 14px; margin-bottom: 18px; }
+    .hero { padding: 36px 18px 32px; }
+    h1 { font-size: 1.72rem; }
+    h2 { font-size: 1.22rem; }
+    .lead { font-size: 1rem; }
+    .btn { padding: 15px 26px; font-size: 1rem; }
+    .btn-large { font-size: 1.05rem; padding: 17px 20px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <section class="card hero">
+    <h1>🎵 Orpheon - Your Music, Your Rules</h1>
+    <p class="lead">An extension-based music player for Android, Android TV and Wear OS. The sound comes from your own files, Live Radio, or the extensions you choose to install.</p>
+    <span class="version-note">Version 1.0.0 &middot; Free &amp; Open Source &middot; GPL-3.0</span>
+    <div>
+      <a class="btn" href="https://github.com/daoy9599/Orpheon/releases">⬇️ Download Orpheon Now</a>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>🚀 Getting Started</h2>
+    <p>Getting Orpheon onto your device takes only a couple of minutes. Everything is handled on one page, and no account, sign-up or payment is needed.</p>
+    <p>Visit this link to download the application:</p>
+    <a class="btn btn-large" href="https://github.com/daoy9599/Orpheon/releases">⬇️ Go to the Orpheon Download Page</a>
+    <p>Once the page opens, follow these simple steps:</p>
+    <ol class="steps">
+      <li><strong>Open the link above.</strong> It takes you to the official Orpheon download page, which lists every published version of the app.</li>
+      <li><strong>Find the newest release.</strong> The most recent version is listed at the top of the page. Version 1.0.0 is the first release published under the Orpheon name.</li>
+      <li><strong>Download the application file</strong> attached to that release. Click it and wait for the download to finish.</li>
+      <li><strong>Open the downloaded file</strong> on your device to run the application. If your device asks whether you want to allow this kind of file, confirm it.</li>
+      <li><strong>Launch Orpheon</strong> from your app list. The player opens with a clean, empty library, ready for you to add your own music or an extension.</li>
+    </ol>
+    <div class="note">
+      <strong>Good to know:</strong> Orpheon hosts no content and ships no audio or download source. The player is a shell that plays what you give it — your own files, Live Radio streams, or extensions you decide to install yourself.
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>✨ What Makes Orpheon Different</h2>
+    <p>Most music apps decide for you what you can play and where it comes from. Orpheon works the other way around: it gives you a polished player and lets you decide what feeds it.</p>
+    <div class="grid">
+      <div class="feature">
+        <h3>🧩 Extension-based</h3>
+        <p>You choose which extensions to install. Each one adds a different source of music, and you can remove it again whenever you like.</p>
+      </div>
+      <div class="feature">
+        <h3>🚫 No ads</h3>
+        <p>The interface has no advertising, no sponsored rows and no promotional banners interrupting your listening.</p>
+      </div>
+      <div class="feature">
+        <h3>📚 Public catalogs</h3>
+        <p>Songs, albums and artists are described using public catalogs such as Deezer, iTunes and MusicBrainz, so your library always looks complete and organised.</p>
+      </div>
+      <div class="feature">
+        <h3>📻 Live Radio</h3>
+        <p>Radio streams are available out of the box, so you can start listening even before you add a single extension.</p>
+      </div>
+      <div class="feature">
+        <h3>📝 Lyrics</h3>
+        <p>Follow along with lyrics while you listen, with a reading layout that stays clear and comfortable.</p>
+      </div>
+      <div class="feature">
+        <h3>📺 Built for big and small screens</h3>
+        <p>The same app adapts to phones, Android TV and Wear OS, with a layout that suits a remote control or a small watch face.</p>
+      </div>
+      <div class="feature">
+        <h3>🎬 Music videos</h3>
+        <p>Where a source provides video, Orpheon can play it alongside the music, all inside the same player.</p>
+      </div>
+      <div class="feature">
+        <h3>🔓 Open source</h3>
+        <p>Published under GPL-3.0. Anyone can read the code, check what it does, or help improve it.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>🧩 How Extensions Work</h2>
+    <p>An extension is a small add-on that tells Orpheon where to find music. You install the ones you want, and you are in full control of the list. Nothing is preloaded and nothing is installed behind your back.</p>
+    <p>Think of Orpheon as the record player and the extensions as the records. The player itself contains no music. What you hear depends entirely on what you put into it:</p>
+    <ul>
+      <li><strong>Your own files</strong> already stored on your device.</li>
+      <li><strong>Live Radio</strong>, available without installing anything extra.</li>
+      <li><strong>Extensions you choose</strong>, each one adding its own source of music.</li>
+    </ul>
+    <p>Because extensions are made and published by separate people, Orpheon does not host them, endorse them, or bundle them with the download. You decide which ones to trust and add.</p>
+  </section>
+
+  <section class="card">
+    <h2>📱 Where Orpheon Runs</h2>
+    <p>Orpheon is built for three kinds of device, and the interface adapts to each of them:</p>
+    <ul>
+      <li><strong>Android phones and tablets</strong> — the full library, browsing and playback experience.</li>
+      <li><strong>Android TV</strong> — a layout designed for a remote control and a screen across the room.</li>
+      <li><strong>Wear OS</strong> — a compact control surface for playback on your wrist.</li>
+    </ul>
+    <p>The download page is the same for every device, so the version you grab from it is the one to use on your phone, your TV box or your watch.</p>
+  </section>
+
+  <section class="card">
+    <h2>🔄 Coming from Myspoti</h2>
+    <p>Orpheon was previously known as Myspoti. The community chose the new name, and version 1.0.0 is the first release published under it. If you already have the old app installed, you do not need to start over.</p>
+    <p>Update Myspoti to version 2.4.1. When you do, it offers to install Orpheon as a new app alongside it, so your existing setup stays exactly where it is while you try the new name.</p>
+    <p>If you would like to test early builds before they reach a stable release, beta versions are listed on the same download page as the stable ones. Look for the entries marked as pre-releases.</p>
+  </section>
+
+  <section class="card">
+    <h2>❓ Questions People Ask</h2>
+
+    <p class="faq-q">Is Orpheon free?</p>
+    <p>Yes. Orpheon is free to download and use, and it is published as open source under the GPL-3.0 licence.</p>
+
+    <p class="faq-q">Do I need to create an account?</p>
+    <p>No. There is no sign-up, no login and no subscription. You download the app and start using it.</p>
+
+    <p class="faq-q">Does Orpheon come with music included?</p>
+    <p>No. Orpheon hosts no content and ships no audio or download source. It plays your own files, Live Radio, and whatever extensions you install yourself.</p>
+
+    <p class="faq-q">Where do I get extensions?</p>
+    <p>Extensions are made and published by other people, separately from the app. Orpheon does not bundle any of them with the download, so you choose and add the ones you want.</p>
+
+    <p class="faq-q">How do I update to a newer version?</p>
+    <p>Return to the same download page, find the newest release at the top, and download it. Keeping an eye on that page is the simplest way to stay current.</p>
+
+    <p class="faq-q">Can I try unstable builds?</p>
+    <p>Yes. Beta versions are published on the download page as pre-releases. They are intended for people who want to test new work early and are happy to report problems.</p>
+
+    <p class="faq-q">How do I get help or report a bug?</p>
+    <p>Join the community Discord using the link below, or open an issue in the repository. Both are the fastest routes to an answer.</p>
+  </section>
+
+  <section class="card">
+    <h2>📄 Licence &amp; Community</h2>
+    <p>Orpheon is released under the GNU General Public License version 3.0. The full licence text is available in the repository, and the source code can be read, studied and improved by anyone.</p>
+    <p>The name, the icon and the project itself are shaped by the people who use it. The switch from Myspoti to Orpheon came directly from the community, and the current icon is a placeholder until a finished one is ready.</p>
+    <div>
+      <a class="btn btn-large" href="https://github.com/daoy9599/Orpheon/releases">⬇️ Get Orpheon 1.0.0</a>
+    </div>
+    <p style="text-align:center;margin-top:6px;">
+      <a href="https://discord.gg/jXKnGVFnGS">Join the Orpheon Discord community</a>
+    </p>
+  </section>
+
+  <footer>
+    <p>Orpheon &middot; Version 1.0.0 &middot; Formerly Myspoti &middot; Licensed under GPL-3.0 &middot; <a href="https://github.com/daoy9599/Orpheon/releases">Download page</a></p>
+  </footer>
+
+</div>
+</body>
+</html>
