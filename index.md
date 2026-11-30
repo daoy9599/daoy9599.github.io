@@ -1,15 +1,13 @@
 ---
-title: "Hi! This is a title."
+title: "Hi! My name is ."
 about:
     template: solana
-    image: images/yourphoto.png
+    image: images/dasha2.png
     links:
-        - icon: mastodon
-          href: https://your.mastodon.here
         - icon: github
-          href: https://your.github.here
+          href: https://github.com/dayermol
         - icon: linkedin
-          href: https://your.linkedin.here
+          href: https://your.linkedin.here](https://www.linkedin.com/in/dasha-yermol-b6a3aa1a0/
 ---
 
-Just write markdown here! This is your home page, it's where folks will land when they go to the main website address. Anything that is valid [Quarto Markdown](https://quarto.org/docs/authoring/markdown-basics.html) can go here!
+Dasha studies how facial expressions and other nonverbal signals are communicated and interpreted, as well as how these signals become coordinated in a dyad's interaction over time (i.e., affective nonverbal synchrony). Her work also examines the functions of affective nonverbal synchrony and how synchrony varies across individuals, relationships, and social contexts. Additionally, she is interested in identifying statistical methods that appropriately capture the nested, dynamic, and interdependent nature of affective data.
