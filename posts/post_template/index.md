@@ -1,8 +1,8 @@
 ---
 title: "Device Validation Project"
-image: watch_cartoon.jpg
+image: watch_cartoon.png
 lightbox: true
-description: "Your post description"
+description: "Validating Heart Period Estimates From the Garmin Vivosmart 5 Smartwatch and Mindware ECG Across Various Tasks"
 author:
   - name: Dasha Yermol
     url: [Link to preprint](https://osf.io/preprints/psyarxiv/wcyfk_v1)
