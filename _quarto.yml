@@ -10,7 +10,7 @@ website:
     left:
       - href: index.md
         text: Home
-      - href: resume.md
+      - href: resume.pdf
         text: Resume
       - posts.md
     right:
