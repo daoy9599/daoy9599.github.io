@@ -3,14 +3,14 @@ project:
   output-dir: docs
 
 website:
-  title: "My Personal Website"
+  title: "Dasha Yermol"
   site-url: https://dayermol.github.io
-  description: "My Personal Website's Description"
+  description: "PhD Student at the University of Kansas"
   navbar:
     left:
       - href: index.md
         text: Home
-      - href: cv.md
+      - href: resume.md
         text: Resume
       - posts.md
     right:
