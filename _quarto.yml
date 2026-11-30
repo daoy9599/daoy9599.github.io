@@ -12,6 +12,8 @@ website:
         text: Home
       - href: resume.pdf
         text: Resume
+      - href: cv.pdf
+        text: CV
       - posts.md
     right:
       - icon: rss
