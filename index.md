@@ -13,3 +13,9 @@ about:
 I am currently a 4th year PhD student at the University of Kansas in the [Brain, Behavior, and Quantitative Science program](https://psychology.ku.edu/bbq) in the [Department of Psychology](https://psychology.ku.edu/). I am co-mentored by Dr. Jeff Girard in the [Affective Communication & Computing lab](https://affcom.ku.edu/) and Dr. Katie Hoemann in the [Emotions in Context lab](https://emotionsincontextlab.com/).
 
 I study how `facial expressions` and other nonverbal signals are communicated and interpreted, as well as how these signals become coordinated in a dyad's interaction over time (i.e., `affective nonverbal synchrony`). Additionally, I am interested in further developing the statistical methods that appropriately capture the nested, dynamic, and interdependent nature of affective data.
+
+I have experience with: 
+• using a variety of study designs for academic and user research (lab experiments, field experiments, online surveys, naturalistic observation, interviews)
+• behavioral and facial video-coding/observation
+• integrating psychological, sociological, and organizational theories to explain human behavior
+• a broad range of statistical analysis types (correlations, t-tests/ANOVA, regression, multilevel modeling/HLM, structural equation modeling, factor analysis)
